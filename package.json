@@ -1,0 +1,1 @@
+{"name":"tem-dose","private":true,"type":"module","engines":{"node":"22.x"},"scripts":{"test":"node --test teste/app.test.mjs","dev":"node teste/servidor.mjs"},"dependencies":{"web-push":"3.6.7"}}

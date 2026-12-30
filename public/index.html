@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tem dose? Vacina da mpox em São Paulo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Digite seu CEP e veja qual SAE de São Paulo tem a 1ª dose da vacina da mpox mais perto de você.">
+<meta property="og:title" content="Tem dose?"><meta property="og:description" content="Veja qual SAE de São Paulo tem a 1ª dose da vacina da mpox mais perto de você.">
+<meta property="og:type" content="website"><meta name="theme-color" content="#1d3fd1">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icone-192.png"><link rel="apple-touch-icon" href="/icone-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--azul:#1d3fd1;--noite:#0f1f66;--sol:#ffc933;--pele:#ffd9b8;--tinta:#141a33;--cinza:#5a6178;--linha:#d9ddeb;--bom:#0b7a4b;--ruim:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.faixa{padding:clamp(28px,5vw,60px) max(5vw,16px)}.faixa>*{max-width:1080px;margin-inline:auto}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.02;margin:0}
+h1{font-size:clamp(64px,13vw,132px);letter-spacing:-.02em}h2{font-size:clamp(32px,5vw,46px);margin-bottom:12px}
+p{margin:0 0 14px;max-width:62ch}
+header{background:var(--azul);color:#fff;position:relative;overflow:hidden}
+header>div{position:relative;z-index:1}header p{font-size:20px;max-width:30ch;margin:12px 0 26px}
+header svg{position:absolute;right:-90px;top:-40px;width:min(62vw,640px);max-width:none;margin:0}
+label{font-weight:600;display:block;margin-bottom:6px}
+.busca{display:flex;gap:10px;max-width:460px;flex-wrap:wrap}
+input[type=text]{flex:1 1 170px;font:600 22px "Instrument Sans",sans-serif;padding:12px 14px;border:0;border-radius:8px;color:var(--tinta);background:#fff}
+button,.bt{font:600 17px "Instrument Sans",sans-serif;min-height:48px;padding:10px 22px;border:0;border-radius:8px;background:var(--sol);color:var(--tinta);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:disabled{opacity:.6;cursor:wait}.sec{background:#fff;box-shadow:inset 0 0 0 2px var(--tinta)}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}header :focus-visible{outline-color:#fff}
+.erro{min-height:1.5em;margin:10px 0 0;font-size:16px;font-weight:600}
+.topo{background:var(--sol);padding:22px 24px;border-radius:12px;margin:0 0 22px;font-size:18px}.topo b{display:block;font:800 clamp(28px,4.5vw,40px)/1.05 "Sofia Sans Condensed",sans-serif;margin-bottom:6px}
+.topo.sem{background:#eceffa}
+ol{list-style:none;padding:0;margin:0}li.u{display:grid;grid-template-columns:76px 1fr auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--linha);align-items:start}
+.km{font:800 28px/1 "Sofia Sans Condensed",sans-serif}.u strong{display:block;font-size:18px}.u small{display:block;font-size:15px;color:var(--cinza)}
+.st{font-weight:600;text-align:right}.sim{color:var(--bom)}.nao{color:var(--ruim)}.outro{color:var(--cinza)}
+.u a{color:var(--azul);font-weight:600;font-size:15px;display:inline-block;padding:9px 16px 9px 0}
+.avisos{background:#eceffa}fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:600;padding:0;margin-bottom:8px}
+.op{display:flex;flex-wrap:wrap;gap:8px}.op label{margin:0;position:relative}.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.op span{display:grid;place-items:center;min-width:58px;min-height:46px;padding:0 12px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px #aab2cf}
+.op input:checked+span{background:var(--azul);color:#fff;box-shadow:none}.op input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:2px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:0 0 20px}.ck input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--azul)}
+.dica{background:#fff;border-radius:10px;padding:16px 18px;max-width:640px;margin-bottom:18px}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}.duas ul{padding-left:20px;margin:0}
+footer{background:var(--noite);color:#fff;font-size:15px}footer a{color:#fff}
+ol.curta li:nth-child(n+6){display:none}[hidden]{display:none!important}
+@media(max-width:600px){li.u{grid-template-columns:62px 1fr}.st{grid-column:2;text-align:left}header.faixa{padding-top:190px}header svg{right:-60px;top:-75px;width:370px}header p{max-width:30ch}}
+</style></head><body>
+<header class="faixa">
+<svg viewBox="0 0 640 560" aria-hidden="true"><g transform="rotate(-38 330 260)"><rect x="46" y="186" width="600" height="190" rx="95" fill="#0f1f66" opacity=".45"/><rect x="30" y="160" width="600" height="190" rx="95" fill="#ffd9b8"/><path d="M125 160h410a95 95 0 0 1 92 72H33a95 95 0 0 1 92-72z" fill="#ffe7d2"/><rect x="225" y="160" width="210" height="190" fill="#f7b98c"/><rect x="243" y="178" width="174" height="154" rx="14" fill="#fff3e6"/><g fill="#e79d6d"><circle cx="90" cy="225" r="8"/><circle cx="135" cy="255" r="8"/><circle cx="90" cy="285" r="8"/><circle cx="180" cy="225" r="8"/><circle cx="180" cy="285" r="8"/><circle cx="480" cy="225" r="8"/><circle cx="525" cy="255" r="8"/><circle cx="480" cy="285" r="8"/><circle cx="570" cy="225" r="8"/><circle cx="570" cy="285" r="8"/></g><path d="M330 205v100M280 255h100" stroke="#1d3fd1" stroke-width="30" stroke-linecap="round"/></g></svg>
+<div><h1>Tem dose?</h1><p>Veja qual SAE de São Paulo tem a 1ª dose da vacina da mpox perto de você.</p>
+<form id="f"><label for="cep">Seu CEP</label><div class="busca"><input type="text" id="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000" required><button id="ir">Buscar</button></div><p class="erro" id="erro" role="alert"></p></form></div>
+</header>
+<main>
+<section class="faixa" id="res" hidden><div><h2 id="rt">Perto de você</h2><div id="topo" role="status"></div><ol id="lista"></ol><button type="button" class="sec" id="mais" aria-controls="lista">Ver todas as unidades</button></div></section>
+<section class="faixa avisos"><div><h2>Receba um aviso</h2><p>Escolha quando procurar. O aviso chega neste aparelho, sem precisar deixar o site aberto.</p>
+<div id="ios" class="dica" hidden><b>No iPhone, falta um passo:</b> toque em Compartilhar, depois em “Adicionar à Tela de Início”, e abra o site pelo ícone novo. O iPhone só libera avisos assim.</div>
+<div id="ligado" class="dica" hidden><b>Avisos ligados.</b> <span id="resumo"></span></div>
+<form id="a"><fieldset><legend>Dias</legend><div class="op" id="dias"></div></fieldset>
+<fieldset><legend>Horários</legend><div class="op" id="horas"></div></fieldset>
+<label class="ck"><input type="checkbox" id="sempre"><span>Avisar também quando a busca não encontrar dose</span></label>
+<div class="op"><button id="ligar">Ligar avisos</button><button type="button" class="sec" id="desligar" hidden>Desligar e apagar meus dados</button></div><p class="erro" id="ea" role="alert"></p></form>
+<p><small>A busca sai alguns minutos depois da hora escolhida. Os SAEs abrem de segunda a sexta, das 7h às 19h.</small></p></div></section>
+<section class="faixa"><div class="duas"><div><h2>Quem pode tomar</h2><p>Pessoas a partir de 18 anos que façam parte de um destes grupos:</p><ul><li>vivem com HIV</li><li>usam PrEP</li><li>trabalham em laboratório com amostras do vírus</li><li>tiveram contato próximo com um caso confirmado, após avaliação do serviço de saúde</li></ul><p style="margin-top:14px"><a href="https://prefeitura.sp.gov.br/web/saude/w/vacina%C3%A7%C3%A3o-contra-a-mpox">Confira as regras na página da Prefeitura</a></p></div>
+<div><h2>Antes de sair</h2><p>As doses podem acabar entre uma consulta e outra. Ligue para a unidade, confirme se ainda há vacina e pergunte o que levar.</p><button class="sec" id="comp">Enviar para um amigo</button></div></div></section>
+</main>
+<footer class="faixa"><div><p>Site independente, sem vínculo com a Prefeitura. Os dados vêm do <a href="https://deolhonafila.prefeitura.sp.gov.br/">De Olho na Fila</a>.</p><p>Seu CEP fica neste aparelho. Para achar a região, ele é consultado no ViaCEP e a rua no OpenStreetMap. Se você ligar os avisos, guardamos o endereço de envio do seu navegador, os dias, os horários e uma localização arredondada para cerca de 1 km. Ao desligar, tudo é apagado.</p></div></footer>
+<script type="module" src="/app.js"></script></body></html>
